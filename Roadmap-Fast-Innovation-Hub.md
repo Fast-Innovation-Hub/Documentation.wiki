@@ -3,7 +3,7 @@
 Dibentuk Sebagai Salah Satu Program Kerja dari Kepengurusan Forum Alumni Telkom University Kepengurusan 2021 - 2025
 Sebagai Portal Edukasi, Inkubasi dan Bisnis Matching Bisnis Alumni 
 
-Diinisiasi oleh pada 02/01/2022 Minggu Pukul 16.01 WIB @google meets
+Diinisiasi pada 02/01/2022 Minggu Pukul 16.01 WIB @google meets oleh
 - Jaka Arya Pradana
 - Bobby 
 - Muhammad Shiddiq Azis
